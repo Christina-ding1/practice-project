@@ -8,4 +8,4 @@ my first repository
 
 ## 学习目标
 - [ ] 掌握基础的 Git 命令
-- [ ] 将自己的简历整合在GitHub中
+- [ ] 将自己的简历整合在GitHub中，但是我不太会使用
